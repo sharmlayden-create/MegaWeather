@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">天气</string>
+    <string name="title_activity_main">天气</string>
+    <string name="package_name">com.megaweather.app</string>
+    <string name="custom_url_scheme">com.megaweather.app</string>
+    <string name="widget_description">显示当前城市天气</string>
+    <string name="widget_small_description">显示当前天气概况</string>
+</resources>

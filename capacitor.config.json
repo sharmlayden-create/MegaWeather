@@ -1,0 +1,16 @@
+{
+  "appId": "com.megaweather.app",
+  "appName": "MegaWeather",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#1e293b",
+    "allowMixedContent": true
+  },
+  "plugins": {
+    "StatusBar": {
+      "overlaysWebView": true,
+      "style": "DARK",
+      "backgroundColor": "#00000000"
+    }
+  }
+}
